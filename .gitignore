@@ -1,0 +1,8 @@
+# Advent of Code puzzle inputs
+**/input.txt
+
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
